@@ -1,0 +1,13 @@
+.btn{
+    background-color: blueviolet;
+    color: white;
+    margin: 5px;
+}
+
+.container{
+    background-color: cornsilk;
+    border: 2px solid tomato;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 30px;
+}

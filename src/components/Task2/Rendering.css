@@ -1,0 +1,13 @@
+.container-1{
+    background-color: rgba(243, 241, 235, 0.945);
+    border: 2px solid gray;
+    border-radius: 12px;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+
+.btn-1{
+    background-color: #0652DD;
+    color: white;
+    margin: 5px;
+}
